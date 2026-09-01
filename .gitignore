@@ -1,0 +1,28 @@
+# C++ Build Artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# Executables
+svgtopng
+svgtopng.exe
+test
+test.exe
+xmldump
+xmldump.exe
+
+# Output and Log Files
+output/*
+!output/.gitkeep
+test_log.txt
+delivery.zip
+
+# IDE and System Files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
